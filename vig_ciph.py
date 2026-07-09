@@ -13,7 +13,7 @@ punctuation = set(string.punctuation)
 revAlph = {v: k for k, v in alph.items()}
 
 # provides the correct formatting for the user
-print("\nUsage: python vigenere_cipher.py [-e|-d] <text> <key>")
+print("\nUsage: python vigenere_cipher.py (-e|-d) <text> <key>")
 
 # checks if requirement arguments given, if not, the program ends
 if len(sys.argv) < 4:
